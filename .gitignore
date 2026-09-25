@@ -1,0 +1,37 @@
+# Dependencies
+node_modules
+pixoriva-admin/node_modules
+
+# Build outputs
+dist
+dist-ssr
+dist.zip
+pixoriva-admin/dist
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+*.env
+pixoriva-admin/.env
+pixoriva-admin/.env.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
